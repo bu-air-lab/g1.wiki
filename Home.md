@@ -29,4 +29,4 @@ To make use of this wiki, the following basic knowledge will facilitate your und
 
 # Table of Contents
 
-* [How to setup a G1 robot](aaa)
+* [How to setup a G1 robot](https://github.com/bu-air-lab/g1/wiki/How-to-Setup-G1-Robot)
