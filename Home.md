@@ -27,3 +27,6 @@ To make use of this wiki, the following basic knowledge will facilitate your und
 | G1 Control SDK    | Unitree SDK (Python/C++)                      |
 | Network Setup     | Ethernet, Router, or local Wi-Fi connection   |
 
+# Table of Contents
+
+* [How to setup a G1 robot](aaa)
