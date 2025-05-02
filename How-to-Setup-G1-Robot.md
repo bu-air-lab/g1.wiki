@@ -47,12 +47,14 @@ If unsure about the IP, check your router's DHCP client list or use a network sc
 ## Firmware Check &amp; Update (Optional)
 > Note: Firmware updates may be unstable. Check Unitree forums or support before proceeding.
 
-### To check the firmware version:
+To check the firmware version:
 
-<code class="language-bash">cat /etc/g1_version
+```bash
+cat /etc/g1_version
+```
 
-### To update firmware:
+To update firmware:
 
-Use the Unitree App or official USB tool (if provided).
+* Use the Unitree App or official USB tool (if provided).
 
-Be cautious: updating firmware may brick the robot if interrupted.
+* Be cautious: updating firmware may brick the robot if interrupted.
